@@ -1,3 +1,31 @@
+HEAD
 __pycache__/
 venv/
 .env
+=======
+# Виртуальное окружение
+env/
+venv/
+*.env
+*.pyenv
+
+# Файлы для кеширования
+__pycache__/
+*.py[cod]
+
+# Файлы среды разработки
+.idea/
+.vscode/
+*.iml
+
+# Логи и временные файлы
+*.log
+*.bak
+*.swp
+
+# Игнорировать временные файлы
+tmp_data.txt
+
+# Системные файлы
+Thumbs.db  # Windows
+652380ac324c15bdeb410bf45666b925da9bac7f
